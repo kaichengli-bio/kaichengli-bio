@@ -2,7 +2,7 @@
 
 UC Berkeley, class of 2030. Integrative Biology and Economics. I'm interested in where biology, capital and strategy meet: how biotech assets get valued, financed and decided on.
 
-I build small, tested projects that answer one question each, show their assumptions, and say where they could be wrong.
+Each project below is small and tested, answers one question, and says where it could be wrong.
 
 ## Projects
 
@@ -17,4 +17,4 @@ Does the FIB-4 blood score catch liver stiffness in US adults with diabetes? A s
 
 ## How I work
 
-Design, judgment and validation decisions are mine. Implementation is AI-assisted, and each repo's tests check the code against hand-computed values rather than trusting it. Nothing here is investment advice.
+I choose the projects. The design, code and write-ups are done with heavy AI help (Claude), and each repo has automated tests. Nothing here is investment advice.
